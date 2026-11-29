@@ -1,0 +1,19 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "theodore.cat",
+	"name": "Theodore Click Image",
+	"version": "v1.0.0",
+	"developers": ["DurppyPigz"],
+	"description": "Theodore is so Theodorable",
+	"resources": {
+		"sprites": [
+			"resources/theodore.png"
+		]
+	}
+}
